@@ -1,5 +1,11 @@
 # @workflow/astro
 
+## 4.0.0-beta.6
+
+### Patch Changes
+
+- @workflow/builders@4.0.1-beta.23
+
 ## 4.0.0-beta.5
 
 ### Patch Changes

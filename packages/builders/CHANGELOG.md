@@ -1,5 +1,12 @@
 # @workflow/builders
 
+## 4.0.1-beta.23
+
+### Patch Changes
+
+- @workflow/core@4.0.1-beta.24
+- @workflow/errors@4.0.1-beta.7
+
 ## 4.0.1-beta.22
 
 ### Patch Changes
